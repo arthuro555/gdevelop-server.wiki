@@ -1,0 +1,2 @@
+Welcome to the gdevelop-server wiki!
+This project is still in an early state. A very limited group of people have access to the client at this time. This wiki is intended for those people mainly. If you cannot code in Js, this won't be useful to you.
